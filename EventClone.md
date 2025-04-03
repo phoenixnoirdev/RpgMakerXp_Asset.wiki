@@ -33,3 +33,21 @@ Définissez là à 'true' pour activer les logs et à false pour les désactiver
 
 # Exemple:
 
+Dans un premier temps, crée les un événement dans une zone inaccessible a l'utilisateur.
+Cette événement servira d'événement source.
+![](https://github.com/phoenixnoirdev/RpgMakerXp_Asset/blob/main/EventClone/Screen/Event%20clone%20origine.png)
+
+
+Ensuite il suffit de crée l'événement qui contiendra les appel pour cloner l'événement sources.
+![](https://github.com/phoenixnoirdev/RpgMakerXp_Asset/blob/main/EventClone/Screen/Event%20clone%20appel%20script%20in%20event.png)
+
+
+Maintenant place au test.
+On peu observer sur le jeux lancer en bas a droite mes évènement sources pour différents essais.
+Ainsi que les clone qui sont disperser sur la maps, d'un des évènement sources.
+
+Sur la vision éditeur a gauche on peu observer que le seul événement dans la zone jouable, est l'événement sur le feu de camp.
+Cet événement contient les appel pour crée les instance d'événement source.
+Et bien sure le point de spawn.
+En dehors de ses éléments aucun autre événement n'es présent dans cette zone la, on peu observer la différences entre les deux vue.
+![](https://github.com/phoenixnoirdev/RpgMakerXp_Asset/blob/main/EventClone/Screen/Event%20clone%20Test.png)
